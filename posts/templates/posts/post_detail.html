@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-9">
+        <nav aria-label="breadcrumb" class="mb-4">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="{% url 'home' %}">Home</a></li>
+                <li class="breadcrumb-item active">{{ post.category.name }}</li>
+            </ol>
+        </nav>
+
+        <div class="card shadow-sm mb-4">
+            <div class="card-body p-5">
+                <div class="d-flex justify-content-between align-items-start mb-4">
+                    <div>
+                        <span class="badge bg-primary-subtle text-primary border border-primary-subtle rounded-pill mb-3 px-3">
+                            {{ post.category.name }}
+                        </span>
+                        <h1 class="display-5 fw-bold text-dark">{{ post.title }}</h1>
+                        <div class="text-muted mt-2">
+                            <i class="bi bi-person-circle me-1"></i> Shared by <strong>{{ post.author.username }}</strong> 
+                            <span class="mx-2">|</span>
+                            <i class="bi bi-calendar3 me-1"></i> {{ post.created_at|date:"F d, Y" }}
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="my-4 opacity-10">
+
+                <div class="post-content mb-5 lead text-dark" style="white-space: pre-line;">
+                    {{ post.content }}
+                </div>
+
+                {% if post.link %}
+                <div class="alert alert-light border shadow-sm p-4 rounded-4">
+                    <h5 class="fw-bold mb-3"><i class="bi bi-link-45deg me-1"></i> Reference Link</h5>
+                    <p class="mb-3 text-secondary">The author provided an external link for further reading:</p>
+                    <a href="{{ post.link }}" target="_blank" class="btn btn-outline-primary fw-bold px-4">
+                        Visit External Resource <i class="bi bi-box-arrow-up-right ms-1"></i>
+                    </a>
+                </div>
+                {% endif %}
+            </div>
+        </div>
+
+        <div class="text-center mt-5">
+            <a href="{% url 'home' %}" class="btn btn-link text-decoration-none fw-bold">
+                <i class="bi bi-arrow-left me-2"></i> Back to Home
+            </a>
+        </div>
+    </div>
+</div>
+{% endblock %}
