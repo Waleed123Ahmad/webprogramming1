@@ -176,10 +176,10 @@ The application is built using the **MVT (Model-View-Template)** architectural p
 ---
 
 ## 📝 Task Distribution & AI Usage
-- **Core Architecture**: Designed and implemented by the student with assistance from AI for boilerplate setup.
-- **UI/UX Design**: Built using Bootstrap components for a clean, modern medical aesthetic.
-- **Workflow Logic**: Custom implementation of the pending-approval system using Django's model choices and view logic.
-- **AI Tools**: Used for code debugging, documentation generation, and UI polishing.
+- **Core Architecture**: Designed and implemented by Waleed with assistance from AI for boilerplate setup.
+- **UI/UX Design**: Built by Zuhair Alnasser using Bootstrap components for a clean, modern medical aesthetic.
+- **Workflow Logic**: Custom implementation of the pending-approval system using Django's model choices and view logic by Waleed.
+- **AI Tools**: Used for code debugging, documentation generation, and UI polishing by both.
 
 ---
 **Course**: Web Programming
